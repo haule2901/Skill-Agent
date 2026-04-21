@@ -1,0 +1,6 @@
+{
+  "name": "skill-agent-shortio",
+  "private": true,
+  "type": "module",
+  "description": "Reusable Short.io skill package for Skill-Agent"
+}

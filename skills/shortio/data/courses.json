@@ -1,0 +1,14 @@
+[
+  {
+    "key": "PS",
+    "name": "Public Speaking",
+    "aliases": ["public speaking", "ps"],
+    "url": "https://example.com/public-speaking"
+  },
+  {
+    "key": "EMAIL",
+    "name": "Email Mastery",
+    "aliases": ["email mastery", "email"],
+    "url": "https://example.com/email-mastery"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "key": "facebook-main",
+    "name": "Facebook Main",
+    "aliases": ["facebook", "facebook-main"],
+    "utm_source": "facebook-main"
+  },
+  {
+    "key": "youtube-main",
+    "name": "YouTube Main",
+    "aliases": ["youtube", "youtube-main"],
+    "utm_source": "youtube-main"
+  },
+  {
+    "key": "email-main",
+    "name": "Email Main",
+    "aliases": ["email", "email-main"],
+    "utm_source": "email-main"
+  }
+]
